@@ -1,0 +1,49 @@
+.loader-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.courses-heading {
+  color: #1e293b;
+  padding-left: 40px;
+  font-size: 32px;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+
+.ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.failed-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-heading {
+  color: #475569;
+  font-size: 32px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.failure-info {
+  color: #64748b;
+  font-size: 18px;
+  font-family: 'Roboto';
+  font-weight: 400;
+}
+
+.retry-btn {
+  background-color: #4656a1;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 25px 10px 25px;
+  outline: none;
+}

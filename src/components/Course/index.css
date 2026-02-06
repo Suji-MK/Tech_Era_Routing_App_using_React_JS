@@ -1,0 +1,13 @@
+.list-items {
+  color: #1e293b;
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+.li p {
+  margin: 10px;
+}

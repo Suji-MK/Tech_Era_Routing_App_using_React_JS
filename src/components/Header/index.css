@@ -1,0 +1,12 @@
+.header-container {
+  background-color: #f1f5f9;
+  padding: 20px;
+}
+
+.website-logo-img {
+  height: 80px;
+  width: 250px;
+  padding-left: 40px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
